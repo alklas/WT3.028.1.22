@@ -1,0 +1,13 @@
+html {
+	background-color: #DDFF8D;
+}
+a {
+	color: #ff2fb2;
+}
+a:visited {
+	color: #BF4A94;
+}
+a:hover {
+	color: #A60F6E;
+	font-weight: bold;
+}
